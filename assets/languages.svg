@@ -10,5 +10,9 @@
   </style>
   <rect x="0.5" y="0.5" width="419" height="199" rx="12" fill="#120C26" stroke="#2E2260"/>
   <text x="25" y="36" class="title">Most Used Languages</text>
-  <text x="25" y="110" class="label">No public code yet. Push a repo!</text>
+  <clipPath id="bar"><rect x="25" y="56" width="370" height="10" rx="5"/></clipPath>
+  <rect x="25" y="56" width="370" height="10" rx="5" fill="#2A1F4D"/>
+  <g clip-path="url(#bar)"><rect x="25.00" y="56" width="352.05" height="10" fill="#512BD4"/><rect x="377.05" y="56" width="17.95" height="10" fill="#7C4DFF"/></g>
+  <g class="fade" style="animation-delay:200ms"><circle cx="31" cy="97.5" r="6" fill="#512BD4"/><text x="45" y="102" class="value" style="font-weight:600">HTML</text><text x="203" y="102" class="label" text-anchor="end">95.1%</text></g>
+  <g class="fade" style="animation-delay:310ms"><circle cx="221" cy="97.5" r="6" fill="#7C4DFF"/><text x="235" y="102" class="value" style="font-weight:600">Python</text><text x="393" y="102" class="label" text-anchor="end">4.9%</text></g>
 </svg>
